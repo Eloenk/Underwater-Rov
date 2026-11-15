@@ -1,0 +1,37 @@
+{
+  "vehicle": "Sub",
+  "version": "Sub-stable",
+  "features": {
+    "ENABLE_DSHOT": true,
+    "HAL_WITH_BIDIR_DSHOT": true,
+    "AP_BLHELI_SUPPORTED": true,
+    "AP_BARO_MS5837_ENABLED": true,
+    "AP_COMPASS_ENABLED": false,
+    "AP_GPS_BLKP_ENABLED": false,
+    "AP_TERRAIN_AVAILABLE": false,
+    "AP_OPTICALFLOW_ENABLED": false,
+    "AP_PROXIMITY_ENABLED": false,
+    "AP_AIRSPEED_ENABLED": false,
+    "AP_WINDVANE_ENABLED": false,
+    "AP_PARACHUTE_ENABLED": false,
+    "AP_LANDINGGEAR_ENABLED": false,
+    "AP_WINCH_ENABLED": false,
+    "AP_WHEEL_ENCODER_ENABLED": false,
+    "AP_BEACON_ENABLED": false,
+    "AP_ICENGINE_ENABLED": false,
+    "AP_EFI_ENABLED": false,
+    "AP_RCPROTOCOL_ENABLED": false,
+    "AP_TORPEDO_ENABLED": false
+  },
+  "parameters": {
+    "MOT_PWM_TYPE": 5,
+    "FRAME_CONFIG": 1,
+    "SERVO_DSHOT_ESC": 1,
+    "SERVO_BLH_AUTO": 1,
+    "SERVO_BLH_MASK": 255,
+    "SERVO_BLH_3DMASK": 255,
+    "COMPASS_ENABLE": 0,
+    "EK3_SRC1_YAW": 0,
+    "ARMING_CHECK": 65531
+  }
+}

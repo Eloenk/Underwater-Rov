@@ -65,6 +65,14 @@ ROV/
 │   ├── npu/                        # Python NPU subprocess supervisor
 │   ├── supervisor/                 # Exponential backoff module supervisor
 │   └── video/                      # V4L2 ioctls, fsnotify hotplug, MJPEG HTTP server
+├── ardusub/                        # Custom ArduSub build profiles, DShot, compassless docs & parms
+│   ├── README.md                   # ArduSub integration overview
+│   ├── CUSTOM_BUILDER_GUIDE.md     # custom.ardupilot.org generation guide
+│   ├── FEATURE_SHAVING.md          # Subsystem trimming & memory optimization
+│   ├── DSHOT_MOTOR_SETUP.md        # DShot300/600, ESC setup & thruster matrices
+│   ├── COMPASSLESS_CONFIGURATION.md# Magnetometer-free EKF3 gyro configuration
+│   ├── rov_ardusub_dshot.parm      # Production ArduSub parameter defaults
+│   └── custom_build_options.json   # Machine-readable feature flags
 ├── companion.yaml                  # System configuration file
 ├── companion.service               # Linux systemd service unit file with log rate-limiting
 ├── detection/                      # Python AI defect & crack detection engine
